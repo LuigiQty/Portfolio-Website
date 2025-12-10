@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+      <link
+  rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+/>
+
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="nav-container">
+            <a href="#home" class="logo">Ludz</a>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#home" class="nav-link">HOME</a></li>
+                <li><a href="#skills" class="nav-link">SKILLS</a></li>
+                <li><a href="#projects" class="nav-link">PROJECTS</a></li>
+                <li><a href="#about" class="nav-link">ABOUT</a></li>
+                <li><a href="#contact" class="nav-link">CONTACT</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Home Section -->
+<!-- Showcase Section -->
+<section id="home">
+  <div id="star-field"></div>
+
+  <div class="hero-container">
+
+<div class="hero-content">
+  <h1 id="intro">Hi, my name is <span id="typed-name"></span></h1>
+  <p>
+    I'm an aspiring web developer passionate about building modern,
+    responsive, and user-friendly websites.
+  </p>
+  <a href="#contact" class="cta-button">Hire Me</a>
+  <a href="img/Final-Resume-purcov.pdf.pdf" download class="cta-button">Download CV</a>
+
+  <!-- Social Icons -->
+  <div class="hero-socials">
+
+          <a href="https://www.facebook.com/jay.ludz.1/" target="_blank" class="social-icon">
+        <i class="fab fa-facebook-f"></i>
+    </a>
+    
+    <a href="https://www.instagram.com/yourprofile" target="_blank" class="social-icon">
+        <i class="fab fa-instagram"></i>
+    </a>
+
+    <a href="https://twitter.com/yourprofile" target="_blank" class="social-icon">
+        <i class="fab fa-twitter"></i>
+    </a>
+    
+
+  </div>
+</div>
+    <!-- Image Section -->
+    <div class="hero-image">
+      <div class="glow-effect"></div>
+
+      <div class="ring-outer"></div>
+      <div class="ring-middle"></div>
+      <div class="ring-inner"></div>
+
+      <img src="img/ludzzz.jpg" alt="Profile Picture" class="profile-image" />
+
+      <div class="gravity-warp"></div>
+      <div class="space-dust"></div>
+    </div>
+
+  </div>
+</section>
+
+
+
+
+
+
+<section id="skills">
+        <h2 class="section-title">My Skills</h2>
+        
+        <div class="skills-grid">
+         <div class="skill-card" data-width="80">
+                <div class="skill-image-wrapper">
+                    <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=400&h=250&fit=crop" alt="Web Development" class="skill-image">
+                </div>
+                <div class="skill-content">
+                    <div>
+                        <h3>Web Development</h3>
+                        <p>Creating responsive and modern websites</p>
+                    </div>
+                    <div>
+                        <div class="skill-progress">
+                            <div class="progress-bar"></div>
+                            <span class="skill-percentage">90%</span>
+                        </div>
+                        <div class="expanded-content">
+                            <div class="skill-tags">
+                                <span class="skill-tag">HTML5</span>
+                                <span class="skill-tag">CSS</span>
+                                <span class="skill-tag">JavaScript</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="skill-card" style="--progress-width: 85%">
+                <div class="skill-image-wrapper">
+                    <img src="img/which-web-design-platform-is-right-for-you.png" alt="UI/UX Design" class="skill-image">
+                </div>
+                <div class="skill-content">
+                    <div>
+                        <h3>UI/UX Design</h3>
+                        <p>Designing beautiful user interfaces</p>
+                    </div>
+                    <div>
+                        <div class="skill-progress">
+                            <div class="progress-bar"></div>
+                            <span class="skill-percentage">85%</span>
+                        </div>
+                        <div class="expanded-content">
+                            <div class="skill-tags">
+                                <span class="skill-tag">Figma</span>
+                                <span class="skill-tag">Canva</span>
+                                <span class="skill-tag">Photoshop</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="skill-card" style="--progress-width: 80%">
+                <div class="skill-image-wrapper">
+                    <img src="img/Best-Programming-Languages-for-Android-App-Development-in-2023.jpg" alt="Mobile Development" class="skill-image">
+                </div>
+                <div class="skill-content">
+                    <div>
+                        <h3>Mobile Development</h3>
+                        <p>Building cross-platform applications</p>
+                    </div>
+                    <div>
+                        <div class="skill-progress">
+                            <div class="progress-bar"></div>
+                            <span class="skill-percentage">8%</span>
+                        </div>
+                        <div class="expanded-content">
+                            <div class="skill-tags">
+                                <span class="skill-tag">Android Studio</span>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Projects Section -->   
+ <section id="projects">
+        <h2 class="section-title">My Projects</h2>
+        <div class="slider-container">
+            <div class="slider-wrapper">
+                <div class="slider-track" id="sliderTrack">
+                    <!-- Slide 1 -->
+                    <div class="project-slide">
+                        <div class="project-image-side">
+                            <img src="img/proj1.PNG" alt="Barangay Complaint System" class="project-image">
+                        </div>
+                        <div class="project-content-side">
+                            <span class="project-number">PROJECT 01</span>
+                            <h3>Ecommerce Website</h3>
+                            <p>Ludz Kickz is a modern e-commerce shoe store offering stylish, high-quality footwear for every step. From trendy sneakers to everyday essentials, the site delivers a smooth shopping experience with easy navigation, fast checkout, and a clean, professional design. Built to showcase products clearly and attractively, Ludz Kickz is crafted for customers who want comfort, style, and convenience in one place.</p>
+                           
+                        </div>
+                    </div>
+
+                    <!-- Slide 2 -->
+                    <div class="project-slide">
+                        <div class="project-image-side">
+                            <img src="img/Capture.PNG" alt="Portfolio Website" class="project-image">
+                        </div>
+                        <div class="project-content-side">
+                            <span class="project-number">PROJECT 02</span>
+                            <h3>Portfolio Website</h3>
+                            <p>A modern and responsive personal portfolio built using HTML, CSS, and JavaScript with smooth animations. Showcases projects with an elegant and minimalist design approach.</p>
+                         
+                        </div>
+                    </div>
+
+                    <!-- Slide 3 -->
+                    <div class="project-slide">
+                        <div class="project-image-side">
+                            <img src="img/figma.PNG" alt="Weather App" class="project-image">
+                        </div>
+                        <div class="project-content-side">
+                            <span class="project-number">PROJECT 03</span>
+                            <h3>Dental Clinic Website</h3>
+                            <p>Jian Smile Dental Clinic is a modern dental practice focused on providing high-quality, personalized dental care. The website showcases their services, appointment booking, and patient-friendly resources, emphasizing a clean, professional design and intuitive user experience.</p>
+                          
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="slider-controls">
+                <button class="slider-btn" id="prevBtn">‹</button>
+                <div class="slider-dots" id="dotsContainer"></div>
+                <button class="slider-btn" id="nextBtn">›</button>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- About Section -->
+<section id="about">
+    <h2 class="section-title">About Me</h2>
+    
+    <div class="about-card">
+        <div class="about-content">
+            <div class="about-image-container">
+      
+                
+                <div class="image-platform">
+                    <img src="img/aski.jfif" alt="Profile Picture" class="about-image-main">
+                </div>
+            </div>
+            
+            <div class="about-text">
+                <p>I'm a dedicated developer with a passion for creating innovative digital solutions. With years of experience in web development, I specialize in building responsive, user-friendly applications that make a difference.</p>
+                
+                <p>My journey in technology began with curiosity and has evolved into a career focused on continuous learning and growth. I enjoy tackling complex problems and turning ideas into reality through clean, efficient code.</p>
+                
+                <p>When I'm not coding, you can find me exploring new technologies, contributing to open-source projects, or sharing knowledge with the developer community.</p>
+                
+                <div class="highlights">
+                    <div class="highlight-item">
+                        <span class="number">2+</span>
+                        <span class="label">Years Experience</span>
+                    </div>
+                    <div class="highlight-item">
+                        <span class="number">3+</span>
+                        <span class="label">Projects Done</span>
+                    </div>
+                    <div class="highlight-item">
+                        <span class="number">100%</span>
+                        <span class="label">Dedication</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <!-- Contact Section -->
+<section id="contact">
+  <h2 class="section-title">Contact Me</h2>
+
+  <div class="contact-container">
+    <!-- Contact Info -->
+    <div class="contact-info">
+      <h3>Let's Connect</h3>
+      <div class="contact-item">
+        <div class="contact-icon">📧</div>
+        <div><strong>Email</strong><br>lugi_anlocatan@sjp2cd.edu</div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-icon">📱</div>
+        <div><strong>Phone</strong><br>09672778702</div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-icon">📍</div>
+        <div><strong>Location</strong><br>Davao City</div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-icon">💼</div>
+        <div><strong>LinkedIn</strong><br>linkedin.com/in/yourprofile</div>
+      </div>
+    </div>
+
+    <!-- Contact Form -->
+    <form id="contact-form" class="contact-form" action="https://api.web3forms.com/submit" method="POST">
+      <!-- Hidden access key -->
+      <input type="hidden" name="access_key" value="70bb7523-346b-4cbe-876b-ee70d54b579b">
+
+      <div class="form-group">
+        <label for="name">Name *</label>
+        <input type="text" id="name" name="name" required>
+      </div>
+
+      <div class="form-group">
+        <label for="email">Email (optional)</label>
+        <input type="email" id="email" name="email">
+      </div>
+
+      <div class="form-group">
+        <label for="subject">Subject *</label>
+        <input type="text" id="subject" name="subject" required>
+      </div>
+
+      <div class="form-group">
+        <label for="message">Message *</label>
+        <textarea id="message" name="message" rows="5" required></textarea>
+      </div>
+
+      <button type="submit" class="submit-btn">Send Message</button>
+      <div id="contact-feedback" style="margin-top:10px; font-size:0.95rem;"></div>
+    </form>
+  </div>
+</section>
+
+
+  </div>
+</section>
+
+
+<!-- Link your JavaScript file -->
+
+
+
+<!-- GSAP Libraries (must load before your script) -->
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.2/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.2/dist/ScrollTrigger.min.js"></script>
+
+<!-- Theater.js for typing animation -->
+<script src="https://cdn.jsdelivr.net/npm/theaterjs@3.0.0/dist/theater.min.js"></script>
+<!-- Your scripts (after libraries) -->
+ <script type="text/javascript" src="https://cdn.emailjs.com/sdk/3.2/email.min.js"></script>
+ 
+<script src="script.js"></script>
+
+
+
+</body>
+</html>
